@@ -1,0 +1,36 @@
+name: Update stats card
+
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Draw assets/stats.svg
+        run: node scripts/stats.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit the card if it changed
+        run: |
+          if git diff --quiet -- assets/stats.svg; then
+            echo "No change."
+            exit 0
+          fi
+          git config user.name "LUPZN"
+          git config user.email "info@lupzn.de"
+          git add assets/stats.svg
+          git commit -m "Update stats card"
+          git push

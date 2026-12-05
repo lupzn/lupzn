@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-labelledby="title">
+<title id="title">GitHub stats for lupzn: 33 stars, 4 public repositories, 6 languages</title>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+.h{font-size:16px;font-weight:600;fill:#D4A544}
+.n{font-size:26px;font-weight:600;fill:#ECEDF4}
+.l{font-size:12px;fill:#9DA2B8}
+.t{font-size:12px;fill:#ECEDF4}
+</style>
+<rect x="0.5" y="0.5" width="494" height="194" rx="6" fill="#060610" stroke="#262A3A"/>
+<text x="25" y="38" class="h">lupzn on GitHub</text>
+<text x="25" y="82" class="n">33</text><text x="25" y="101" class="l">stars earned</text><text x="175" y="82" class="n">4</text><text x="175" y="101" class="l">public repositories</text><text x="325" y="82" class="n">6</text><text x="325" y="101" class="l">languages</text>
+<text x="25" y="124" class="l">Top languages</text>
+<clipPath id="bar"><rect x="25" y="134" width="445" height="8" rx="4"/></clipPath>
+<g clip-path="url(#bar)"><rect x="25.00" y="134" width="372.37" height="8" fill="#D4A544"/><rect x="397.37" y="134" width="28.78" height="8" fill="#9B7BFF"/><rect x="426.15" y="134" width="24.62" height="8" fill="#4DD2FF"/><rect x="450.77" y="134" width="16.89" height="8" fill="#FF6B6B"/><rect x="467.65" y="134" width="2.35" height="8" fill="#5EF2A3"/></g>
+<circle cx="29" cy="162" r="4" fill="#D4A544"/><text x="39" y="166" class="t">JavaScript <tspan class="l">83.7%</tspan></text><circle cx="179" cy="162" r="4" fill="#9B7BFF"/><text x="189" y="166" class="t">CSS <tspan class="l">6.5%</tspan></text><circle cx="329" cy="162" r="4" fill="#4DD2FF"/><text x="339" y="166" class="t">HTML <tspan class="l">5.5%</tspan></text><circle cx="29" cy="180" r="4" fill="#FF6B6B"/><text x="39" y="184" class="t">Python <tspan class="l">3.8%</tspan></text><circle cx="179" cy="180" r="4" fill="#5EF2A3"/><text x="189" y="184" class="t">Other <tspan class="l">0.5%</tspan></text>
+</svg>
